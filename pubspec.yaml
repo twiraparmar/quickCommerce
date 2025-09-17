@@ -1,0 +1,66 @@
+name: blinkit_clone
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  marquee: ^2.2.3
+  cached_network_image: ^3.2.3
+  shimmer_animation: ^2.2.2
+  provider: ^6.1.5
+  animated_text_kit: ^4.2.2
+  carousel_slider: ^5.1.1
+  speech_to_text: ^7.3.0
+  lottie: ^3.3.1
+  syncfusion_flutter_pdfviewer: ^31.1.20
+  file_picker: ^10.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.4
+  hive_generator: ^2.0.1
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+  - assets/images/
+  - assets/lottie/
+  - assets/images/demo/
+  - assets/gifs/
+  - assets/images/icons/
+  - assets/images/menu_icons/
+
+  fonts:
+    - family: Gilroy
+      fonts:
+        - asset: assets/fonts/Gilroy-Regular.ttf
+        - asset: assets/fonts/Gilroy-Bold.ttf
+          weight: 700
+
+    - family: CeraPro
+      fonts:
+        - asset: assets/fonts/Cera _Pro_Bold.otf
+        - asset: assets/fonts/Cera_Pro_Regular_Italic.otf
+        - asset: assets/fonts/Cera_Pro_Light.otf
+          weight: 700
+
+    - family: Lovelo
+      fonts:
+        - asset: assets/fonts/Lovelo_Black.otf
+          weight: 900
+
